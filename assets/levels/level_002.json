@@ -1,0 +1,22 @@
+{
+  "id": 2,
+  "width": 7,
+  "height": 8,
+  "moves": 22,
+  "colors": ["crown", "book", "shield", "leaf"],
+  "objectives": [
+    { "type": "collectColor", "color": "book", "count": 20 },
+    { "type": "clearObstacle", "obstacle": "box", "count": 6 }
+  ],
+  "layout": [
+    "X . . . . . X",
+    ". . . . . . .",
+    ". . b b b . .",
+    ". . . . . . .",
+    ". . . . . . .",
+    ". . b b b . .",
+    ". . . . . . .",
+    "X . . . . . X"
+  ],
+  "stars": { "two": 7000, "three": 13000 }
+}

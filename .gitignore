@@ -1,0 +1,35 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+*.iml
+*.lock
+build/
+coverage/
+*.code-workspace
+.vscode/
+
+# Dart
+bin/cache/
+.env
+.env.defaults
+
+# IDE
+.idea/
+*.iws
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Test coverage
+coverage/
+lcov.info

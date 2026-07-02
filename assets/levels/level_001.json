@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "width": 7,
+  "height": 8,
+  "moves": 20,
+  "colors": ["crown", "book", "shield", "leaf"],
+  "objectives": [
+    { "type": "collectColor", "color": "crown", "count": 25 }
+  ],
+  "layout": [
+    ". . . . . . .",
+    ". . . . . . .",
+    ". . . . . . .",
+    ". . . . . . .",
+    ". . . . . . .",
+    ". . . . . . .",
+    ". . . . . . .",
+    ". . . . . . ."
+  ],
+  "stars": { "two": 6000, "three": 11000 }
+}
